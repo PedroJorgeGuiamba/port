@@ -1,0 +1,71 @@
+/* Estilo geral */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    height: 100vh;
+    color: white;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.interface{
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+h2.titulo{
+    color: #fff;
+    font-size: 38px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.titulo span{
+    color: green;
+}
+
+
+section.formulario{
+    padding: 80px 4px;
+}
+
+form{
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form input, form textarea{
+    width: 100%;
+    background-color: transparent;
+    border: 2px solid green;
+    border-radius: 5px;
+    color: #fff;
+    padding: 20px 15px;
+    font-size: 18px;
+}
+
+form .btn-enviar input{
+    cursor: pointer;
+}
+
+form .btn-enviar:hover,
+form .btn-enviar input:focus {
+    box-shadow: 0px 0px 8px #fff;
+    transform: scale(1.05);
+    background-color: green;
+    color: #000;
+    transition: .3s;
+}
+
+form textarea{
+    resize: none;
+    max-height: 200px;
+}
